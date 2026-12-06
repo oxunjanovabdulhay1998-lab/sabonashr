@@ -789,9 +789,9 @@ body::before, #order::before{content:""; position:fixed; inset:-20%; z-index:-1;
           <div class="au">R.J. Palacio</div>
           <blockquote>Sen oddiy insonlar qatoriga qo'shila olmaysan,
             chunki sen ajralib turish uchun yaralgansan.</blockquote>
-          <div class="facts"><span>📚 17 mln nusxa sotilgan</span><span>🌍 57 tilga tarjima qilingan</span><span>📖 368 bet</span><span>📦 1 qutida 20 dona</span></div>
+          <div class="facts"><span>📚 17 mln nusxa sotilgan</span><span>🌍 57 tilga tarjima qilingan</span><span>📖 368 bet</span><span>📦 1 qutida 10 dona</span></div>
           <div class="buy">
-            <div class="price" id="heroPrice"><small>Do'kon narxi · −5%</small><s class="was">60 000</s> 57 000 so'm</div>
+            <div class="price" id="heroPrice"><small>Do'kon narxi · −5%</small><s class="was">50 000</s> 47 500 so'm</div>
             <button class="btn btn-gold" onclick="openOrder('sn9')">Buyurtma berish →</button>
             <a class="btn btn-ghost" href="#ulgurji">Ulgurji shartlar</a>
           </div>
@@ -1120,7 +1120,7 @@ var ORDER_ENDPOINT = "/api/order";   /* Vercel serverless funksiyasi */
 var DISCOUNT = 5;
 
 var BOOKS = [
- {id:"sn9", t:"Mo'jiza", a:"", c:"Badiiy", m:"Badiiy · 368 bet", p:60000, pg:368, box:20, img:"sn9.jpg", hot:"Bestseller",
+ {id:"sn9", t:"Mo'jiza", a:"", c:"Badiiy", m:"Badiiy · 368 bet", p:50000, pg:368, box:10, img:"sn9.jpg", hot:"Bestseller",
   au:"R.J. Palacio",
   d:"«Mo‘jiza» — insoniylik, mehr-muhabbat, sabr va hayotga muhabbat haqida hikoya qiluvchi ta’sirchan badiiy asar. Kitob maktab yoshidagi, tashqi ko‘rinishidagi o‘ziga xoslik sababli turli qiyinchiliklarga duch keladigan bolaning hayot yo‘lini tasvirlaydi. Unda bolaning sinovlarga qarshi kurashi, ota-onasi va oilasining mehrli munosabati, qo‘llab-quvvatlashi hamda dalda beruvchi so‘zlari orqali inson qalbiga yo‘l topiladi. Asar bizga har bir inson mehrga, e’tiborga va baxtli yashashga munosib ekanini anglatadi."},
 
@@ -1132,7 +1132,7 @@ var BOOKS = [
   au:"Xolid Munif",
   d:"«Qaddingni ko‘tar» — hayot sinovlari qarshisida tushkunlikka tushgan, o‘zini chorasiz his qilayotgan insonlarga umid va dalda bag‘ishlovchi kitob. Unda har bir yangi kun yangi imkoniyat, har bir qiyinchilik esa hayot sabog‘i sifatida talqin qilinadi. Kitob insonni taslim bo‘lmaslikka, o‘ziga ishonishga, ruhiyatini mustahkamlashga va hayotning har bir lahzasidan zavq olib yashashga undaydi."},
 
- {id:"sn3", t:"Hayot saboqlari", a:"", c:"Ma'naviyat", m:"Ma'naviyat · 180 bet", p:30000, pg:180, box:40, img:"sn3.jpg",
+ {id:"sn3", t:"Hayot saboqlari", a:"", c:"Ma'naviyat", m:"Ma'naviyat · 180 bet", p:36000, pg:180, box:40, img:"sn3.jpg",
   au:"Xolid Munif",
   d:"«Hayot saboqlari» — o‘tmish va bugungi kunning buyuk mutafakkirlari, olimlari hamda donishmandlarining hayotiy tajribalari va hikmatli fikrlarini jamlagan kitob. Undagi har bir iqtibos qisqa bo‘lsa-da, teran ma’nosi bilan insonni chuqur mushohadaga chorlaydi. Kitobxon har bir sahifada hayot, insoniylik, vaqt va qadriyatlar haqida o‘ylashga, o‘ziga kerakli xulosalar chiqarishga undaladi."},
 
@@ -1148,11 +1148,11 @@ var BOOKS = [
   au:"Usmon Shavkatulloh",
   d:"«Solihlar davrasida» — Payg‘ambarimiz Muhammad sollallohu alayhi vasallam, sahobalar, tobeinlar, buyuk allomalar va solih zotlarning hayotidan hikoya qiluvchi ibratli kitob. Undagi ta’sirli voqealar qalbni yumshatadi, tafakkurni boyitadi, iymonni yangilaydi. Bu kitobni mutolaa qilar ekansiz, go‘yo solihlar davrasida o‘tirgandek ma’naviy zavq olasiz."},
 
- {id:"sn7", t:"Osuda oila", a:"", c:"Oila", m:"Oila · 320 bet", p:36000, pg:320, box:16, img:"sn7.jpg",
+ {id:"sn7", t:"Osuda oila", a:"", c:"Oila", m:"Oila · 320 bet", p:40000, pg:320, box:16, img:"sn7.jpg",
   au:"",
   d:"«Osuda oila» — oilada mehr-muhabbat, o‘zaro hurmat va xotirjamlikni qaror toptirishga chorlovchi kitob. Unda er-xotin munosabatlari, oilaviy qiyinchiliklarni yengib o‘tish, bir-birining haq-huquqlarini ado etish, ota-onaga hurmat va farzand tarbiyasi kabi muhim masalalar yoritiladi. Kitob oilaviy baxtni asrash, halol va pokiza avlodni tarbiyalash hamda haqiqiy osuda hayot qurishda muhim qo‘llanmadir."},
 
- {id:"sn8", t:"Sahobalardek bo'ling!", a:"", c:"Siyrat", m:"Siyrat · 208 bet", p:36000, pg:208, box:16, img:"sn8.jpg",
+ {id:"sn8", t:"Sahobalardek bo'ling!", a:"", c:"Siyrat", m:"Siyrat · 208 bet", p:36000, pg:208, box:20, img:"sn8.jpg",
   au:"Solih Ahmad Shomiy",
   d:"«Sahobalardek bo‘ling» — Rasululloh sollallohu alayhi vasallamning eng yaqin safdoshlari bo‘lgan sahobalarning ibratli hayot yo‘llarini yorituvchi kitob. Unda sahobalarning Rasulullohga bo‘lgan muhabbati, din yo‘lidagi fidoyiliklari, mashaqqat va sinovlar qarshisidagi sabr-matonati, Allohga bo‘lgan mustahkam ishonchi va Payg‘ambarimiz ko‘rsatmalariga sadoqati ta’sirli voqealar orqali ochib beriladi. Kitob sahobalarni tanishga va ulardan ibrat olishga chorlaydi."}
 ];
